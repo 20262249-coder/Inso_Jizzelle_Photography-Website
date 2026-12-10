@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Us - Capture Studio</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>CAPTURE STUDIO</h1>
+    <p>Capturing Moments, Creating Memories</p>
+</header>
+
+<nav>
+    <a href="../index.html">Home</a>
+    <a href="about us.html">About us</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="services.html">Services</a>
+    <a href="packages.html">Packages</a>
+    <a href="booking.html">Booking</a>
+    <a href="contact.html" class = "active" >Contact</a>
+</nav>
+
+<main id="contact">
+
+    <section class="hero">
+        <h2>Contact Us</h2>
+        <p>Have questions or inquiries? Send us a message using the form below.</p>
+    </section>
+
+    <div class="two-col">
+
+        <section class="card">
+            <h2>Get in Touch</h2>
+            <p><strong>Studio Name:</strong> Capture Studio</p>
+            <p><strong>Email:</strong> capturestudio@gmail.com</p>
+            <p><strong>Phone:</strong> 0934-123-4567</p>
+            <p><strong>Address:</strong> Philippines</p>
+
+            <h3>Our Services</h3>
+            <p>Portrait Photography</p>
+            <p>Wedding Photography</p>
+            <p>Birthday Photography</p>
+            <p>Event Photography</p>
+            <p>Nature Photography</p>
+        </section>
+
+        <section class="card">
+            <h2>Send Us a Message</h2>
+
+            <form id="contactForm" class="validate-form">
+
+                <label>Full Name:</label>
+                <input type="text" name="fullname"
+                    placeholder="Enter your full name" required>
+
+                <label>Email Address:</label>
+                <input type="email" name="email"
+                    placeholder="Enter your email" required>
+
+                <label>Phone Number:</label>
+                <input type="tel" name="phone"
+                    placeholder="Enter your phone number"
+                    pattern="[0-9]{11}"
+                    title="Please enter an 11-digit phone number"
+                    required>
+
+                <label>Your Message:</label>
+                <textarea name="message" rows="5"
+                    placeholder="Write your message here..."
+                    required></textarea>
+
+                <button type="submit" class="btn">
+                    Send Message
+                </button>
+
+            </form>
+        </section>
+
+    </div>
+
+</main>
+
+<footer>
+    <p>© 2026 Capture Studio</p>
+</footer>
+</body>
+</html>
